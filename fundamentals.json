@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-24T19:36:21+00:00",
+ "fetched": "2026-12-25T19:23:35+00:00",
  "source": "NSE bhavcopy (prices) + Yahoo Finance via yfinance (fundamentals)",
  "universe": "Nifty 500",
  "failed": [],
@@ -49,9 +49,9 @@
   {
    "v": 2,
    "ticker": "ACMESOLAR",
-   "name": "ACME Solar Holdings Limited",
+   "name": "ACMESOLAR",
    "sector": "Power",
-   "mcap": 28629,
+   "mcap": null,
    "revG3y": 22.6,
    "epsG": 80.1,
    "opm": 84.9,
@@ -60,19 +60,19 @@
    "de": 3.93,
    "fcf": -4073,
    "pat": 499,
-   "pe": 35.0,
-   "peg": 0.44,
+   "pe": null,
+   "peg": null,
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:14:30+00:00"
+   "fetched": "2026-12-25T19:23:46+00:00"
   },
   {
    "v": 2,
    "ticker": "ABBOTINDIA",
-   "name": "Abbott India Limited",
+   "name": "ABBOTINDIA",
    "sector": "Healthcare",
-   "mcap": 57628,
+   "mcap": null,
    "revG3y": 9.0,
    "epsG": 9.7,
    "opm": 31.4,
@@ -81,12 +81,12 @@
    "de": 0.04,
    "fcf": 1278,
    "pat": 1552,
-   "pe": 34.9,
-   "peg": 3.59,
+   "pe": null,
+   "peg": null,
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:14:32+00:00"
+   "fetched": "2026-12-25T19:23:47+00:00"
   },
   {
    "v": 2,
@@ -1036,9 +1036,9 @@
   {
    "v": 2,
    "ticker": "CENTRALBK",
-   "name": "Central Bank of India",
+   "name": "CENTRALBK",
    "sector": "Financial Services",
-   "mcap": 30214,
+   "mcap": null,
    "revG3y": 9.3,
    "epsG": 10.4,
    "opm": null,
@@ -1047,12 +1047,12 @@
    "de": 0.48,
    "fcf": 2346,
    "pat": 4524,
-   "pe": 6.3,
-   "peg": 0.6,
+   "pe": null,
+   "peg": null,
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:14:33+00:00"
+   "fetched": "2026-12-25T19:23:49+00:00"
   },
   {
    "v": 2,
@@ -1099,9 +1099,9 @@
   {
    "v": 2,
    "ticker": "CIPLA",
-   "name": "Cipla Limited",
+   "name": "CIPLA",
    "sector": "Healthcare",
-   "mcap": 128414,
+   "mcap": null,
    "revG3y": 7.4,
    "epsG": -26.4,
    "opm": 22.2,
@@ -1110,12 +1110,12 @@
    "de": 0.02,
    "fcf": 861,
    "pat": 3879,
-   "pe": 44.3,
+   "pe": null,
    "peg": null,
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:14:35+00:00"
+   "fetched": "2026-12-25T19:23:50+00:00"
   },
   {
    "v": 2,
@@ -1141,9 +1141,9 @@
   {
    "v": 2,
    "ticker": "COHANCE",
-   "name": "Cohance Lifesciences Limited",
+   "name": "COHANCE",
    "sector": "Healthcare",
-   "mcap": 21620,
+   "mcap": null,
    "revG3y": 19.2,
    "epsG": -63.1,
    "opm": 19.6,
@@ -1152,12 +1152,12 @@
    "de": 0.1,
    "fcf": 148,
    "pat": 179,
-   "pe": 474.8,
+   "pe": null,
    "peg": null,
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:14:36+00:00"
+   "fetched": "2026-12-25T19:23:51+00:00"
   },
   {
    "v": 2,
@@ -1183,9 +1183,9 @@
   {
    "v": 2,
    "ticker": "COROMANDEL",
-   "name": "Coromandel International Limited",
+   "name": "COROMANDEL",
    "sector": "Chemicals",
-   "mcap": 62448,
+   "mcap": null,
    "revG3y": 2.0,
    "epsG": -5.4,
    "opm": 10.7,
@@ -1194,12 +1194,12 @@
    "de": 0.52,
    "fcf": 17,
    "pat": 1956,
-   "pe": 40.1,
+   "pe": null,
    "peg": null,
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:14:38+00:00"
+   "fetched": "2026-12-25T19:23:52+00:00"
   },
   {
    "v": 2,
@@ -1477,9 +1477,9 @@
   {
    "v": 2,
    "ticker": "EMAMILTD",
-   "name": "Emami Limited",
+   "name": "EMAMILTD",
    "sector": "Fast Moving Consumer Goods",
-   "mcap": 17348,
+   "mcap": null,
    "revG3y": 3.5,
    "epsG": -3.9,
    "opm": 26.5,
@@ -1488,12 +1488,12 @@
    "de": 0.06,
    "fcf": 757,
    "pat": 775,
-   "pe": 23.7,
+   "pe": null,
    "peg": null,
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:14:39+00:00"
+   "fetched": "2026-12-25T19:23:54+00:00"
   },
   {
    "v": 2,
@@ -1918,9 +1918,9 @@
   {
    "v": 2,
    "ticker": "GRAPHITE",
-   "name": "Graphite India Limited",
+   "name": "GRAPHITE",
    "sector": "Capital Goods",
-   "mcap": 16965,
+   "mcap": null,
    "revG3y": -3.6,
    "epsG": -62.1,
    "opm": 13.5,
@@ -1929,12 +1929,12 @@
    "de": 0.06,
    "fcf": -170,
    "pat": 175,
-   "pe": 73.0,
+   "pe": null,
    "peg": null,
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:14:42+00:00"
+   "fetched": "2026-12-25T19:23:55+00:00"
   },
   {
    "v": 2,
@@ -2947,9 +2947,9 @@
   {
    "v": 2,
    "ticker": "MGL",
-   "name": "Mahanagar Gas Limited",
+   "name": "MGL",
    "sector": "Oil Gas & Consumable Fuels",
-   "mcap": 11061,
+   "mcap": null,
    "revG3y": 9.4,
    "epsG": -19.1,
    "opm": 16.6,
@@ -2958,12 +2958,12 @@
    "de": 0.03,
    "fcf": 87,
    "pat": 841,
-   "pe": 16.8,
+   "pe": null,
    "peg": null,
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:14:43+00:00"
+   "fetched": "2026-12-25T19:23:56+00:00"
   },
   {
    "v": 2,
@@ -3388,9 +3388,9 @@
   {
    "v": 2,
    "ticker": "PNBHOUSING",
-   "name": "PNB Housing Finance Limited",
+   "name": "PNBHOUSING",
    "sector": "Financial Services",
-   "mcap": 28838,
+   "mcap": null,
    "revG3y": 9.2,
    "epsG": 18.2,
    "opm": null,
@@ -3399,19 +3399,19 @@
    "de": 2.77,
    "fcf": -9017,
    "pat": 2291,
-   "pe": 12.3,
-   "peg": 0.67,
+   "pe": null,
+   "peg": null,
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:14:45+00:00"
+   "fetched": "2026-12-25T19:23:57+00:00"
   },
   {
    "v": 2,
    "ticker": "PTCIL",
-   "name": "PTC Industries Limited",
+   "name": "PTCIL",
    "sector": "Capital Goods",
-   "mcap": 42123,
+   "mcap": null,
    "revG3y": 40.1,
    "epsG": 63.9,
    "opm": 28.6,
@@ -3420,12 +3420,12 @@
    "de": 0.17,
    "fcf": -386,
    "pat": 102,
-   "pe": 283.3,
-   "peg": 4.43,
+   "pe": null,
+   "peg": null,
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:14:46+00:00"
+   "fetched": "2026-12-25T19:23:59+00:00"
   },
   {
    "v": 2,
@@ -3703,9 +3703,9 @@
   {
    "v": 2,
    "ticker": "RBLBANK",
-   "name": "RBL Bank Limited",
+   "name": "RBLBANK",
    "sector": "Financial Services",
-   "mcap": 64977,
+   "mcap": null,
    "revG3y": 12.2,
    "epsG": 19.8,
    "opm": null,
@@ -3714,19 +3714,19 @@
    "de": 1.06,
    "fcf": 7344,
    "pat": 879,
-   "pe": 30.2,
-   "peg": 1.53,
+   "pe": null,
+   "peg": null,
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:14:47+00:00"
+   "fetched": "2026-12-25T19:24:00+00:00"
   },
   {
    "v": 2,
    "ticker": "RAINBOW",
-   "name": "Rainbow Children's Medicare Limited",
+   "name": "RAINBOW",
    "sector": "Healthcare",
-   "mcap": 13473,
+   "mcap": null,
    "revG3y": 13.2,
    "epsG": 15.0,
    "opm": 32.7,
@@ -3735,12 +3735,12 @@
    "de": 0.54,
    "fcf": 203,
    "pat": 278,
-   "pe": 46.2,
-   "peg": 3.08,
+   "pe": null,
+   "peg": null,
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:14:49+00:00"
+   "fetched": "2026-12-25T19:24:01+00:00"
   },
   {
    "v": 2,
@@ -3934,9 +3934,9 @@
   {
    "v": 2,
    "ticker": "STARHEALTH",
-   "name": "Star Health and Allied Insurance Company Limited",
+   "name": "STARHEALTH",
    "sector": "Financial Services",
-   "mcap": 36975,
+   "mcap": null,
    "revG3y": 14.0,
    "epsG": -12.8,
    "opm": null,
@@ -3945,12 +3945,12 @@
    "de": 0.06,
    "fcf": 1795,
    "pat": 557,
-   "pe": 35.5,
+   "pe": null,
    "peg": null,
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:14:50+00:00"
+   "fetched": "2026-12-25T19:24:02+00:00"
   },
   {
    "v": 2,
@@ -4039,9 +4039,9 @@
   {
    "v": 2,
    "ticker": "SWIGGY",
-   "name": "Swiggy Limited",
+   "name": "SWIGGY",
    "sector": "Consumer Services",
-   "mcap": 55867,
+   "mcap": null,
    "revG3y": 40.8,
    "epsG": null,
    "opm": -12.0,
@@ -4055,7 +4055,7 @@
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:14:52+00:00"
+   "fetched": "2026-12-25T19:24:03+00:00"
   },
   {
    "v": 2,
@@ -4459,9 +4459,9 @@
   {
    "v": 2,
    "ticker": "URBANCO",
-   "name": "Urban Company Limited",
+   "name": "URBANCO",
    "sector": "Consumer Services",
-   "mcap": 33888,
+   "mcap": null,
    "revG3y": 34.7,
    "epsG": -194.0,
    "opm": -5.7,
@@ -4475,7 +4475,7 @@
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:14:56+00:00"
+   "fetched": "2026-12-25T19:24:05+00:00"
   },
   {
    "v": 2,
@@ -4543,9 +4543,9 @@
   {
    "v": 2,
    "ticker": "WOCKPHARMA",
-   "name": "Wockhardt Limited",
+   "name": "WOCKPHARMA",
    "sector": "Healthcare",
-   "mcap": 38522,
+   "mcap": null,
    "revG3y": 8.4,
    "epsG": null,
    "opm": 22.5,
@@ -4554,12 +4554,12 @@
    "de": 0.45,
    "fcf": 26,
    "pat": 213,
-   "pe": 98.1,
+   "pe": null,
    "peg": null,
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:14:58+00:00"
+   "fetched": "2026-12-25T19:24:06+00:00"
   },
   {
    "v": 2,
@@ -4585,9 +4585,9 @@
   {
    "v": 2,
    "ticker": "ZENTEC",
-   "name": "Zen Technologies Limited",
+   "name": "ZENTEC",
    "sector": "Capital Goods",
-   "mcap": 16731,
+   "mcap": null,
    "revG3y": 46.5,
    "epsG": -32.9,
    "opm": 47.8,
@@ -4596,12 +4596,12 @@
    "de": 0.01,
    "fcf": 183,
    "pat": 193,
-   "pe": 79.5,
+   "pe": null,
    "peg": null,
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:14:59+00:00"
+   "fetched": "2026-12-25T19:24:07+00:00"
   },
   {
    "v": 2,
@@ -4669,9 +4669,9 @@
   {
    "v": 2,
    "ticker": "AETHER",
-   "name": "Aether Industries Limited",
+   "name": "AETHER",
    "sector": "Chemicals",
-   "mcap": 26759,
+   "mcap": null,
    "revG3y": 21.2,
    "epsG": 38.5,
    "opm": 30.9,
@@ -4680,12 +4680,12 @@
    "de": 0.19,
    "fcf": -481,
    "pat": 219,
-   "pe": 107.4,
-   "peg": 2.79,
+   "pe": null,
+   "peg": null,
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:15:01+00:00"
+   "fetched": "2026-12-25T19:24:08+00:00"
   },
   {
    "v": 2,
@@ -4749,6 +4749,27 @@
    "leader": false,
    "asOf": "FY ending 2026-03-31",
    "fetched": "2026-12-24T19:37:35+00:00"
+  },
+  {
+   "v": 2,
+   "ticker": "BIRET",
+   "name": "BIRET",
+   "sector": "Realty",
+   "mcap": null,
+   "revG3y": 35.4,
+   "epsG": 100.8,
+   "opm": 74.2,
+   "opmPrev": 73.5,
+   "roe": 3.1,
+   "de": 0.95,
+   "fcf": 1995,
+   "pat": 481,
+   "pe": null,
+   "peg": null,
+   "moat": 2,
+   "leader": false,
+   "asOf": "FY ending 2026-03-31",
+   "fetched": "2026-12-25T19:24:10+00:00"
   },
   {
    "v": 2,
@@ -4816,9 +4837,9 @@
   {
    "v": 2,
    "ticker": "INOXINDIA",
-   "name": "INOX India Limited",
+   "name": "INOXINDIA",
    "sector": "Capital Goods",
-   "mcap": 24337,
+   "mcap": null,
    "revG3y": 18.0,
    "epsG": 14.1,
    "opm": 23.4,
@@ -4827,12 +4848,12 @@
    "de": 0.07,
    "fcf": 11,
    "pat": 258,
-   "pe": 93.4,
-   "peg": 6.63,
+   "pe": null,
+   "peg": null,
    "moat": 2,
    "leader": false,
    "asOf": "FY ending 2026-03-31",
-   "fetched": "2026-12-18T18:15:04+00:00"
+   "fetched": "2026-12-25T19:24:11+00:00"
   },
   {
    "v": 2,

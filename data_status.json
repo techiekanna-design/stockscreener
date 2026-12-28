@@ -1,12 +1,12 @@
 {
- "run": "2026-12-25T19:23:35+00:00",
+ "run": "2026-12-28T23:27:01+00:00",
  "notes": [
   "universe: Nifty 500 from NSE (500)",
   "prices: bootstrapping 139 symbols from Yahoo (10y)",
-  "prices: appended 0 bhavcopy sessions after 2026-12-24",
-  "fundamentals: 238 of 500 passed the price pre-filter"
+  "prices: appended 1 bhavcopy sessions after 2026-12-24",
+  "fundamentals: 235 of 500 passed the price pre-filter"
  ],
- "fundamentals": 238,
+ "fundamentals": 235,
  "failed": [],
  "prices": 500
 }
